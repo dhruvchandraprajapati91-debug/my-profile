@@ -1,0 +1,290 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body{
+  background: lightgrey;
+  font-family: Arial, sans-serif;
+}
+
+.bg-video {
+      position: fixed;    /* page ke background me fix ho jayega */
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;  /* pura screen cover karega */
+      z-index: -1;        /* content ke peeche */
+    }
+
+    /* Content ke liye styling */
+    .content {
+      position: relative;
+      z-index: 1;
+      color: #fff;
+      text-align: center;
+      padding-top: 40vh;
+      font-family: Arial, sans-serif;
+    }
+
+    /* Overlay (agar dark effect chahiye) */
+    .overlay {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(0,0,0,0.4); /* dark shade */
+      z-index: 0;
+    }
+.welcome {
+  background: #659aef; 
+  padding: 20px 0;
+  text-align: center;
+  font-size: 24px;
+  font-weight: bold;
+  margin-bottom: 40px;
+}
+.navbar {
+  background-color: #9abbef;
+  padding: 10px 0;
+  box-shadow: 0 4px 8px rgba(198, 133, 133, 0.2);
+  margin-bottom: 20px;
+  border-radius: 50%;
+  text-align: center;
+  font-size: 20px;
+  font-weight: bold;
+  color: #333;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  transition: background-color 0.3s ease;
+}
+.navbar:hover {
+  background-color: #7a92d6;
+  color: white;
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.3);
+  transform: translate(-2px, -2px);
+
+
+}
+header h1 {
+  padding: 10px;
+  text-align: center;
+  font-size: 50px;
+}
+header p {
+  text-align: center;
+  font-size: 20px;
+  color: #555;
+}
+.about h1 {
+  font-size: 40px;
+  margin-bottom: 20px;
+  padding-top: 0px;
+  text-align: center;
+}
+.about {
+  background-color:#a3b1aa;
+  color: rgb(7, 58, 141);
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  margin: 20px;
+}
+.about:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.4);
+}
+.about img {
+  border-radius: 50%;
+  border: 5px solid #fe2441;
+  padding: 10px;
+  display: block;
+  margin: 0 auto;
+  width: 200px;
+  height: 200px;
+  object-fit: cover;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  padding-bottom: 10px;
+}
+.about p {
+  max-width: 600px;
+  margin: 20px auto;
+  font-size: 18px;
+  line-height: 1.6;
+  color: #f9f9f9;
+  text-align: center;
+  padding-bottom: 20px;
+  
+}
+.box{
+  background-color: #4f607b;
+  margin: 20px;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  color: white;
+  text-align: center;
+  font-size: 20px;
+  line-height: 1.6;
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.box:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+}
+.skills h1{
+  font-size: 40px;
+  margin-bottom: 5px;
+  padding-top: 40px;
+  text-align: center;
+  color: #38bdf8;
+}
+.skills ul li {
+  border-radius: 20px;
+  padding: 15px;
+  margin: 20px;
+  list-style: none;
+  color: rgb(9, 0, 0);
+  background:linear-gradient(90deg, #d5e38c, #96b8f0);
+  text-align: center;
+  cursor: pointer;
+}
+.skills ul li:hover  {
+  background:linear-gradient(90deg, #e3f21c, #1f70f3);
+  color: white;
+}
+
+    .contact-container {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      padding: 50px;
+    }
+
+    .contact-card {
+      background: #475a78;
+      padding: 40px;
+      border-radius: 15px;
+      box-shadow: 0 8px 25px rgba(0, 0, 0, 0.5);
+      max-width: 600px;
+      width: 100%;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .contact-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 12px 35px rgba(0, 0, 0, 0.6);
+    }
+
+    .contact-card h1 {
+      text-align: center;
+      margin-bottom: 20px;
+      color: #38bdf8; /* cyan */
+    }
+
+    .contact-form label {
+      font-weight: bold;
+      display: block;
+      margin-bottom: 6px;
+      color: #94a3b8;
+    }
+
+    .contact-form input,
+    .contact-form textarea {
+      width: 100%;
+      padding: 12px;
+      margin-bottom: 15px;
+      border: none;
+      border-radius: 8px;
+      background: #0f172a;
+      color: #fff;
+      font-size: 16px;
+      outline: none;
+      transition: all 0.3s ease;
+    }
+
+    .contact-form input:focus,
+    .contact-form textarea:focus {
+      background: #1e293b;
+      border: 1px solid #38bdf8;
+    }
+
+    .contact-form textarea {
+      resize: none;
+      height: 120px;
+    }
+
+    .contact-form button {
+      width: 100%;
+      background: linear-gradient(90deg, #06b6d4, #3b82f6);
+      color: #fff;
+      border: none;
+      padding: 14px;
+      font-size: 16px;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: background 0.3s ease;
+    }
+
+    .contact-form button:hover {
+      background: linear-gradient(90deg, #3b82f6, #06b6d4);
+    }
+
+    /* Social Links */
+    .social {
+      text-align: center;
+      margin-top: 20px;
+    }
+
+    .social a {
+      margin: 0 10px;
+      text-decoration: none;
+      color: #38bdf8;
+      font-weight: bold;
+      transition: color 0.3s ease;
+    }
+
+    .social a:hover {
+      color: #3b82f6;
+    }
+
+    /* Toast messages */
+.toast {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  padding: 12px 16px;
+  border-radius: 8px;
+  color: #fff;
+  font-size: 14px;
+  z-index: 9999;
+  opacity: 0.95;
+  transition: opacity 0.4s ease, transform 0.3s ease;
+}
+.toast.success { background: #16a34a; } /* green */
+.toast.error { background: #dc2626; }   /* red */
+.toast.hide { opacity: 0; transform: translateY(20px); }
+
+/* Video toggle button */
+.video-toggle-btn {
+  position: fixed;
+  left: 20px;
+  bottom: 20px;
+  padding: 10px 14px;
+  font-size: 18px;
+  border: none;
+  border-radius: 10px;
+  background: rgba(255,255,255,0.8);
+  cursor: pointer;
+  z-index: 9998;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.25);
+}
+.video-toggle-btn:hover {
+  background: rgba(200,200,200,0.9);
+}

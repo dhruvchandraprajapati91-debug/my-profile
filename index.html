@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dhruv Chandra Prajapati</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}?v=1">
+  <link rel="icon" type="image/x-jpg" href="static/myphoto.jpg">
+</head>
+<body>
+      <video class="bg-video" autoplay muted loop playsinline>
+    <source src="{{ url_for('static', filename='bg.mp4') }}" type="video/mp4">
+    Your browser does not support the video tag.
+  </video>
+
+  <div class="welcome">
+    <marquee behavior="scroll" direction="right" scrollamount="10">Welcome to My Personal Profile Page!</marquee>
+  </div>
+  <header>
+    <nav class="navbar">  
+    <h1>Dhruv Chandra Prajapabti</h1>
+    <p><em>Aspiring Web Developer</em></p>
+  </header>
+  <section class="about">
+    <h1>About Me</h1>
+    <img src="static/myphoto.jpg" alt="Dhruv Chandra Prajapati" width="200">
+    <p>
+      Hello! I'm Dhruv, a passionate web developer with a keen interest in creating beautiful and functional websites.
+      I love coding and am always eager to learn new technologies.
+    </p>
+  </section>
+  <div class="box">
+    <div class="skills">
+      <h1>Skills</h1>
+      <ul>
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>JavaScript</li> 
+        <li>python</li>
+      </ul>
+    </div>
+  </div>
+  <div class="contact-container">
+    <div class="contact-card">
+      <h1>Contact Me</h1>
+      <form class="contact-form">
+        <label for="name">Full Name</label>
+        <input type="text" id="name" name="name" placeholder="Enter your name" required>
+
+        <label for="email">Email Address</label>
+        <input type="email" id="email" name="email" placeholder="Enter your email" required>
+
+        <label for="message">Message</label>
+        <textarea id="message" name="message" placeholder="Write your message..." required></textarea>
+
+        <button type="submit">Send Message 🚀</button>
+      </form>
+
+      <div class="social">
+        <p>Or connect with me here:</p>
+        <a href="https://www.linkedin.com/in/dhruv-chandra-prajapati-134326375/" target="_blank"><img src="static/linkdin.webp"
+            alt="linkedin" width="40px"></a> |
+        <a href="https://www.facebook.com/profile.php?id=61557567185649" target="_blank"><img src="static/facebook.webp"
+            alt="facebook" width="40px"></a> |
+        <a href="https://www.instagram.com/official_dhruva_9161/" target="_blank"><img src="static/Instagram.webp"
+            alt="instagram" width="25px"></a> |
+        <a href="https://mail.google.com/mail/u/0/#inbox"><img src="static/gmail.webp" alt="gmail" width="25px"
+            height="20px"></a><static>
+      </div>
+    </div>
+  </div>
+  <footer>
+    <p>© 2025 Dhruv Chandra Prajapati</p>
+  </footer>
+  <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+
+
+</html>
